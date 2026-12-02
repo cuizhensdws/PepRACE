@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the accompanying PepRACE manuscript."
+title: "PepRACE: Retrieval-Augmented Convolutional Ensemble for Multilabel Peptide Function Annotation"
+type: software
+authors:
+  - family-names: Cui
+    given-names: Zhen
+  - family-names: Liu
+    given-names: Hui
+  - family-names: Tian
+    given-names: Jie
+  - family-names: Sun
+    given-names: Hongfeng
+  - family-names: Yuan
+    given-names: Lin
+  - family-names: Cui
+    given-names: Can

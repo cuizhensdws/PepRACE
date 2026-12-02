@@ -1,0 +1,4 @@
+-r requirements.txt
+matplotlib==3.11.2
+PyMuPDF==2.1
+rdkit==2026.3.6
